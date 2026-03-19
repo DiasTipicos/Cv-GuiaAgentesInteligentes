@@ -1,0 +1,50 @@
+.post-container {
+  max-width: 820px;
+  margin: auto;
+  padding: 4rem 1.5rem;
+}
+
+.post-container h1 {
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.post-container .date {
+  color: #9c8cff;
+  margin-bottom: 2.5rem;
+}
+
+.post-content {
+  color: #d8d8f0;
+  font-size: 1.1rem;
+  line-height: 1.9;
+}
+
+.post-content p {
+  margin-bottom: 1.6rem;
+}
+.post-container h1 {
+  color: #e9d5ff;
+  text-shadow:
+    0 0 10px #a855f7,
+    0 0 25px #a855f7,
+    0 0 40px rgba(168, 85, 247, 0.8);
+  
+}
+.back-button {
+  background: transparent;
+  border: 2px solid #a855f7;
+  color: #e9d5ff;
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  margin-bottom: 2rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease;
+  animation: neonPulse 3s infinite ease-in-out;
+}
+
+.back-button:hover {
+  transform: translateX(-4px);
+}

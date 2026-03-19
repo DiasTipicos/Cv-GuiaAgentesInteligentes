@@ -1,0 +1,69 @@
+<section class="agents-list">
+
+  <!-- 1️⃣ Guía -->
+  <article
+    class="agent-item neon"
+    [class.open]="openIndex === 0"
+    (click)="toggle(0)"
+  >
+    <header>
+      <h2>Guía de Agentes Inteligentes</h2>
+      <span class="arrow">▾</span>
+    </header>
+
+    <div class="content">
+      <p>
+        Esta guía presenta un enfoque estructurado para el diseño de agentes
+        inteligentes basados en procesos cognitivos, integrando teoría,
+        modelado conceptual y aplicación práctica.
+      </p>
+    </div>
+  </article>
+
+  <!-- 2️⃣ Recursos -->
+  <article
+    class="agent-item neon"
+    [class.open]="openIndex === 1"
+    (click)="toggle(1)"
+  >
+    <header>
+      <h2>Recursos y Descargas</h2>
+      <span class="arrow">▾</span>
+    </header>
+
+    <div class="content">
+      <ul class="resources">
+        <li><a href="#">📄 Descargar guía (PDF)</a></li>
+        <li><a href="#">🔗 Repositorio del proyecto</a></li>
+        <li><a href="#">📚 Referencias académicas</a></li>
+      </ul>
+
+      <p class="note">
+        La versión interactiva estará disponible próximamente.
+      </p>
+    </div>
+  </article>
+
+  <!-- 3️⃣ Proceso -->
+  <article
+    class="agent-item neon"
+    [class.open]="openIndex === 2"
+    (click)="toggle(2)"
+  >
+    <header>
+      <h2>Proceso Cognitivo del Agente</h2>
+      <span class="arrow">▾</span>
+    </header>
+
+    <div class="content">
+      <ol class="process">
+        <li>Percepción del entorno</li>
+        <li>Representación interna</li>
+        <li>Toma de decisiones</li>
+        <li>Acción</li>
+        <li>Evaluación y aprendizaje</li>
+      </ol>
+    </div>
+  </article>
+
+</section>

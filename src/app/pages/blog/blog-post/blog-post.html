@@ -1,0 +1,17 @@
+
+<section class="post-container" *ngIf="post as p">
+
+  <button class="back-button neon" (click)="goBack()">
+    ← Volver al blog
+  </button>
+
+  <h1>{{ p.title }}</h1>
+  <p class="date">{{ p.date }}</p>
+
+  <article
+    class="post-content"
+    [innerHTML]="p.content">
+  </article>
+
+</section>
+

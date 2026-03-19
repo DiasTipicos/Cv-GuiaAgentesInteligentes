@@ -1,0 +1,21 @@
+<section class="blog-list">
+  <article
+    class="blog-card neon"
+    *ngFor="let post of posts"
+    (click)="openPost(post.slug)"
+  >
+
+    <h2 class="title">{{ post.title }}</h2>
+
+    <p class="date">{{ post.date }}</p>
+
+    <p class="excerpt">
+      {{ post.excerpt }}
+    </p>
+
+    <span class="read-more">
+      Leer más →
+    </span>
+
+  </article>
+</section>

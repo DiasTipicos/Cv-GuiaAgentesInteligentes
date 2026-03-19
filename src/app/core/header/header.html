@@ -1,0 +1,24 @@
+<header class="header">
+  <div class="header-left">
+    <span class="logo">Carlos Borunda</span>
+  </div>
+
+  <button class="menu-toggle" (click)="toggleMenu()">
+    ☰
+  </button>
+
+  <nav class="nav" [class.open]="menuOpen()">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()">
+      Inicio
+    </a>
+    <a routerLink="/cv" routerLinkActive="active" (click)="closeMenu()">
+      CV
+    </a>
+    <a routerLink="/blog" routerLinkActive="active" (click)="closeMenu()">
+      Blog
+    </a>
+    <a routerLink="/agentes" routerLinkActive="active" (click)="closeMenu()">
+      Guía de Agentes
+    </a>
+  </nav>
+</header>

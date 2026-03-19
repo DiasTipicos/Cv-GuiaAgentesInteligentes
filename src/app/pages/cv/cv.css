@@ -1,0 +1,98 @@
+.cv {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.cv-title {
+  font-size: 2rem;
+  color: #e0e0e0;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+/* ===== GRID ===== */
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.neon-card.wide {
+  grid-column: span 2;
+}
+
+/* ===== NEON CARD ===== */
+
+.neon-card {
+  position: relative;
+  background: #0f0f1f;
+  padding: 2rem;
+  border-radius: 12px;
+  color: #cfcfe8;
+
+  border: 1px solid rgba(124, 77, 255, 0.4);
+
+  box-shadow:
+    0 0 10px rgba(124, 77, 255, 0.2),
+    inset 0 0 10px rgba(124, 77, 255, 0.1);
+
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.neon-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 20px rgba(124, 77, 255, 0.6),
+    0 0 40px rgba(124, 77, 255, 0.3);
+}
+
+/* ===== TEXT ===== */
+
+.neon-card h2 {
+  color: #9c7dff;
+  margin-bottom: 1rem;
+}
+
+.neon-card h3 {
+  color: #e0e0e0;
+  margin-bottom: 0.2rem;
+}
+
+.neon-card span {
+  font-size: 0.85rem;
+  color: #9c9ccc;
+}
+
+.neon-card p {
+  line-height: 1.6;
+  margin-top: 0.5rem;
+}
+
+.neon-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.neon-card li {
+  margin-bottom: 0.5rem;
+}
+
+/* ===== ITEMS ===== */
+
+.item {
+  margin-bottom: 1.5rem;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+  .cv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .neon-card.wide {
+    grid-column: span 1;
+  }
+}
