@@ -43,7 +43,7 @@
 
 /* Estado abierto */
 .agent-item.open .content {
-  max-height: 500px;
+  max-height: 5000px;
   opacity: 1;
   margin-top: 1rem;
 }
